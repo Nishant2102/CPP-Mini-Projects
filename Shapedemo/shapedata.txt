@@ -1,0 +1,6 @@
+5
+Rectangle 323 red 21 22
+Circle 30 red 14
+Triangle 78 blue 21 22 12 10
+Rectangle 343 blue 90 80
+Circle 124 yellow 34
