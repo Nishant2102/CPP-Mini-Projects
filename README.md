@@ -1,8 +1,8 @@
 # C++ mini projects
 
-Independent exercises in class design, inheritance, accounts, scheduling and resource management. Each folder is a separate program or concept demonstration.
+These are my practice programs for classes, inheritance, operator overloading and a few other C++ topics. Each folder builds separately.
 
-## Build the parking example
+## Parking charges
 
 ```bash
 mkdir -p build
@@ -10,7 +10,7 @@ g++ -std=c++17 Parking_Management_System/*.cpp -o build/parking
 ./build/parking
 ```
 
-Use a C++17 compiler. Compile one directory at a time to avoid multiple entry points.
+Enter `C` for a car and `3` for the number of hours. The program should print a total of ₹100. Try `T` to see how the truck calculation differs.
 
 ## Directory
 
